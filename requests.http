@@ -1,0 +1,7 @@
+### Добавить публичную цель для теста
+POST http://localhost:3000/targets
+Content-Type: application/json
+
+{
+  "resources": ["8.8.8.8", "scanme.nmap.org"]
+}
